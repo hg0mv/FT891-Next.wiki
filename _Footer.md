@@ -1,0 +1,1 @@
+FT891 Next - GPLv3 - [Releases](https://github.com/hg0mv/FT891-Next/releases) - [Issues](https://github.com/hg0mv/FT891-Next/issues) - 73 de HG0MV
